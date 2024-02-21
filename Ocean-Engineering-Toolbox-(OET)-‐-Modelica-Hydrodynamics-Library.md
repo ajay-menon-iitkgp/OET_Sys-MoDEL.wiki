@@ -1,9 +1,9 @@
-# Ocean Engineering Toolbox (OET) - Modelica Library
+
 The Ocean Engineering Toolbox (OET) is a Modelica library to simulate a single-body, floating Wave Energy Converter (WEC) in uni-directional, regular and irregular waves.
 > [!NOTE]
 > This documentation is only applicable to the [latest release](https://github.com/ajay-menon-iitkgp/OET_Sys-MoDEL/releases/latest).
 
-#### Table of Contents
+## Table of Contents
 
 - [About the OET](#about-the-ocean-engineering-toolbox)
 - [OET Tutorial](#tutorial)
